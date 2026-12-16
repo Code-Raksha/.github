@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/Code-Raksha/.github/main/docs/logo.png" width="104" alt="Code Raksha shield">
+
 # Code Raksha
 
 We build tools for cybersecurity research and software development. Our work focuses on how researchers document evidence and how developers check changes before release.
